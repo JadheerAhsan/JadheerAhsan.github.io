@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jadheer Ahsan Kizhakkepurath</title>
+<meta name="claude:search" content="A personal academic portfolio website for a biomedical research assistant. Visitors read about laboratory and computational research, publications, skills and education, and find contact links and a CV download. It focuses on the tumor microenvironment, myeloid cells and single-cell RNA sequencing. It looks like a researcher template with a dark cell-textured header band, an overlapping portrait, a stats column and two-column sections on sage and white.">
+<meta name="description" content="Research Assistant, College of Medicine, Qatar University. Tumor microenvironment, myeloid cells, single-cell RNA sequencing, cancer genomics and machine learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121514);--sage:light-dark(#e6e8e1,#1c201e);--ink:light-dark(#151817,#eef0ec);--soft:light-dark(#5a605c,#aeb5b0);--line:light-dark(#d3d7cf,#323833);--dark:#16201f;--wine:light-dark(#7a1f2e,#ff9fb0);--teal:light-dark(#0b6f6a,#5cc8bf)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.05}
+.big{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.01em}
+.it{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;text-transform:none}
+a{color:var(--teal)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.sec{padding:72px 0}.sec.alt{background:var(--sage)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:48px}
+.cols>h2{font-size:clamp(30px,4.4vw,46px)}
+@media(max-width:780px){.cols{grid-template-columns:1fr;gap:20px}.sec{padding:52px 0}}
+html{scroll-padding-top:60px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--dark);color:#fff}
+nav .wrap{display:flex;gap:22px;align-items:center;height:52px;overflow-x:auto}
+nav b{font-family:Oswald;font-weight:500;letter-spacing:.04em;margin-right:auto;white-space:nowrap;flex:none}
+nav a{flex:none;color:#e9ecea;text-decoration:none;font-size:15px}
+nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
+@media(max-width:600px){nav b{display:none}nav .wrap{gap:16px}}
+</style>
+<nav><div class="wrap"><b>JADHEER AHSAN K.P.</b><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{position:relative;background:linear-gradient(var(--dark) 0 430px,var(--bg) 430px)}
+.band{position:absolute;inset:0 0 auto;height:430px;overflow:hidden}
+.band svg{width:100%;height:100%;display:block}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:48px;padding-top:56px;padding-bottom:40px}
+.hero .wrap+.wrap{display:block;padding-top:0}
+.pic img{display:block;width:100%;height:auto;border-radius:0 0 150px 150px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.intro{color:#fff;padding-top:30px}
+.intro h1{font-size:clamp(38px,6vw,68px)}
+.intro .it{display:block;font-size:clamp(26px,3.4vw,38px);margin-top:6px;color:#f0d9de}
+.icons{display:flex;gap:10px;margin:16px 0 0}
+.icons a{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--dark);font:700 14px Oswald;text-decoration:none}
+.intro p{color:var(--ink);max-width:560px;margin:52px 0 22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;margin:0 10px 10px 0}
+.btn.o{background:none;color:var(--ink);border:2px solid var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;border-top:1px solid var(--line);padding-top:24px}
+.stats b{display:block;font:700 40px/1 Oswald;color:var(--wine)}
+.stats span{font-size:14px;color:var(--soft);line-height:1.3;display:block}
+@media(max-width:900px){.hero{background:linear-gradient(var(--dark) 0 370px,var(--bg) 370px)}.band{height:370px}.hero .wrap{grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:28px}}
+@media(max-width:620px){.hero{background:linear-gradient(var(--dark) 0 230px,var(--bg) 230px)}.band{height:230px}.hero .wrap{grid-template-columns:1fr;padding-top:28px;gap:24px}.pic{max-width:200px}.intro{color:var(--ink);padding-top:0}.intro .it{color:var(--wine)}.intro p{margin-top:16px}.icons a{background:var(--ink);color:var(--bg)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="hero" id="about">
+ <div class="band" aria-hidden="true"><svg id="cells" preserveAspectRatio="xMidYMid slice"></svg></div>
+ <div class="wrap">
+  <div class="pic"><img src="photo.jpg" alt="Portrait of Jadheer Ahsan Kizhakkepurath" width="720" height="828"></div>
+  <div class="intro">
+   <h1 class="big">Jadheer Ahsan Kizhakkepurath</h1>
+   <span class="it">Research Assistant, College of Medicine, Qatar University</span>
+   <div class="icons"><a href="https://www.linkedin.com/in/jadheer-ahsan-kp-411964177/" aria-label="LinkedIn">in</a><a href="https://orcid.org/0000-0001-6002-3923" aria-label="ORCID">iD</a></div>
+   <p>My research interest is the tumor microenvironment, especially how tumor cells reprogram myeloid cells and macrophages to suppress immunity. I am currently working on “Integrative Analysis of Single-Cell RNA Sequencing Data to Uncover Cellular Heterogeneity in Tumor Microenvironment”. I bring bench skills in cell culture and protein work, and cancer genomics with machine learning in R and Python, from three years of research.</p>
+   <a class="btn" href="Jadheer_Ahsan_CV.pdf">Download CV</a><a class="btn o" href="#contact">Contact me</a>
+  </div>
+  </div>
+ </div>
+ <div class="wrap">
+  <div class="stats">
+   <div><b>3 yrs</b><span>research lab experience</span></div>
+   <div><b>2</b><span>peer-reviewed publications</span></div>
+   <div><b>3</b><span>manuscripts in submission</span></div>
+   <div><b>1st</b><span>Rank, MSc</span></div>
+  </div>
+ </div>
+</header>
+
+<style>
+.focus{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.focus .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding-top:30px;padding-bottom:30px}
+.focus h3{font:700 15px Oswald;text-transform:uppercase;letter-spacing:.03em;margin-bottom:6px}
+.focus p{margin:0;font-size:15px;color:var(--soft);line-height:1.45}
+@media(max-width:780px){.focus .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="focus"><div class="wrap">
+ <div><h3>Tumor microenvironment</h3><p>Cellular heterogeneity, myeloid cells and macrophages; single-cell RNA-seq analysis</p></div>
+ <div><h3>Cancer genomics</h3><p>Whole-exome variant calling and pathway analysis</p></div>
+ <div><h3>Machine learning</h3><p>Variant classifiers trained and tested on independent cohorts</p></div>
+ <div><h3>Bench skills</h3><p>Mammalian cell culture, MTT assays, protein expression and Western blot</p></div>
+</div></div>
+
+<style>
+.inst{padding:34px 0}
+.inst .wrap{display:grid;grid-template-columns:minmax(0,160px) minmax(0,1fr);gap:24px;align-items:center}
+.inst small{font:700 15px Oswald;text-transform:uppercase}
+.grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line)}
+.grid6 span{padding:12px 14px;border:1px solid var(--line);font-size:15px;color:var(--soft)}
+@media(max-width:780px){.inst .wrap{grid-template-columns:1fr}.grid6{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="inst"><div class="wrap">
+ <small>Research at</small>
+ <div class="grid6" id="inst"></div>
+</div></div>
+
+<style>
+.lead{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(24px,3vw,30px);line-height:1.3;margin:0 0 18px}
+.cols p{margin:0 0 14px}
+</style>
+<section class="sec alt"><div class="wrap cols">
+ <h2 class="big">Research<br><span class="it">interests</span></h2>
+ <div>
+  <p class="lead">How do tumor cells reprogram myeloid cells and macrophages in the tumor microenvironment to suppress immunity, and can that reprogramming be reversed?</p>
+  <p>I am currently working on “Integrative Analysis of Single-Cell RNA Sequencing Data to Uncover Cellular Heterogeneity in Tumor Microenvironment”, which looks at the different cell populations inside tumors and how they vary.</p>
+  <p>My earlier work gave me the tools for this question: cell culture and protein work at the bench, and cancer genomics with machine learning on the computational side. For my PhD, I want to study the tumor microenvironment in a wet-lab-led group, with these analysis skills alongside.</p>
+ </div>
+</div></section>
+
+<style>
+.cards{display:grid;gap:0}
+.card{padding:22px 0;border-top:1px solid var(--line)}
+.card:last-child{border-bottom:1px solid var(--line)}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--soft);margin-bottom:6px}
+.card .meta b{color:var(--wine);font-weight:600}
+.card h3{font:500 21px/1.25 Oswald;text-transform:uppercase;margin-bottom:8px}
+.card ul{margin:0;padding-left:20px}.card li{margin:4px 0}
+</style>
+<section class="sec" id="research"><div class="wrap cols">
+ <h2 class="big">Research<br><span class="it">experience</span></h2>
+ <div class="cards" id="proj"></div>
+</div></section>
+
+<style>
+.pubs{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.pubs .st{display:inline-block;font:600 13px/1 "Source Sans 3";padding:5px 10px;border-radius:999px;border:1px solid var(--line);margin-top:8px;color:var(--soft)}
+h3.sub{font:700 18px Oswald;text-transform:uppercase;margin:40px 0 14px}
+</style>
+<section class="sec alt" id="publications"><div class="wrap cols">
+ <h2 class="big">Publi&shy;cations</h2>
+ <div>
+  <ul class="pubs" id="pubs"></ul>
+  <h3 class="sub">Conference presentations</h3>
+  <ul class="pubs" id="talks"></ul>
+ </div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px}
+.sk h3{font:700 16px Oswald;text-transform:uppercase;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:15px}
+</style>
+<section class="sec" id="skills"><div class="wrap cols">
+ <h2 class="big">Skills<br><span class="it">and methods</span></h2>
+ <div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+.row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row span{color:var(--soft)}
+</style>
+<section class="sec alt" id="education"><div class="wrap cols">
+ <h2 class="big">Education<br><span class="it">and more</span></h2>
+ <div>
+  <div class="row"><div><b>MSc Applied Microbiology</b>, University of Madras, Chennai<br><span>CGPA 8.888/10, First Rank, First Class with Distinction</span></div><span>2019 – 2021</span></div>
+  <div class="row"><div><b>BSc Microbiology</b>, University of Calicut, Kerala<br><span>First Class</span></div><span>2016 – 2019</span></div>
+  <div class="row"><div><b>Research Mentor and Instructor</b>, Jamia Mueeniyya<br><span>Mentored 120 students from topic selection to thesis writing</span></div><span>2023 – 2024</span></div>
+  <div class="row"><div><b>Laboratory Assistant</b>, Meditech, Kerala<br><span>Clinical culture and antibiotic susceptibility testing under ISO 17025</span></div><span>2021</span></div>
+  <div class="row"><div><b>Best Presentation Award</b>, IGEN Nobel Laureate Lecture Series<br><span>Chennai, India</span></div><span>2020</span></div>
+ </div>
+</div></section>
+
+<style>
+.contact{background:var(--dark);color:#fff}
+.contact .it{color:#f0d9de}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.cgrid small{display:block;color:#aab5b2;font-size:14px}
+.cgrid a{color:#fff;font-weight:600}
+footer{background:#0d1312;color:#8f9a97;font-size:14px;padding:18px 0}
+</style>
+<section class="sec contact" id="contact"><div class="wrap cols">
+ <h2 class="big">Get in<br><span class="it">touch</span></h2>
+ <div class="cgrid">
+  <div><small>Email</small><a href="mailto:jadheerahsankp@gmail.com">jadheerahsankp@gmail.com</a></div>
+  <div><small>Phone</small><a href="tel:+97477475756">+974 7747 5756</a></div>
+  <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/jadheer-ahsan-kp-411964177/">jadheer-ahsan-kp</a></div>
+  <div><small>ORCID</small><a href="https://orcid.org/0000-0001-6002-3923">0000-0001-6002-3923</a></div>
+  <div><small>Based in</small>Doha, Qatar</div>
+  <div><small>CV</small><a href="Jadheer_Ahsan_CV.pdf">Download PDF</a></div>
+ </div>
+</div></section>
+<footer><div class="wrap">© 2026 Jadheer Ahsan Kizhakkepurath</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+$('inst').innerHTML=["College of Medicine, Qatar University","Qatar University","Mahatma Gandhi University","Rajiv Gandhi Centre for Biotechnology","University of Madras","Meditech, Kerala"].map(x=>`<span>${x}</span>`).join('');
+
+const P=[
+ {t:"Integrative Analysis of Single-Cell RNA Sequencing Data to Uncover Cellular Heterogeneity in Tumor Microenvironment",w:"Nov 2026 – present",o:"College of Medicine, Qatar University",g:"Current focus, in progress",b:[
+  "Single-cell RNA-seq analysis of cellular heterogeneity in the tumor microenvironment; at the literature review and pipeline setup stage, no results yet"]},
+ {t:"Machine learning for rare variant pathogenicity in TNBC",w:"Jan – Oct 2026",o:"Qatar University",g:"Genomics and ML",b:[
+  "Processed whole-exome sequencing data from 19 tumor-normal pairs in an R and Python pipeline",
+  "Caught a mutation burden ~100-fold above published TNBC rates and rebuilt variant calling from raw FASTQ",
+  "Trained a classifier on 859 ClinVar-labelled variants from an independent 251-patient cohort; on our 208 test variants it detected all 36 pathogenic variants, where CADD alone missed 7 at its standard cutoff (p = 0.016)",
+  "Manuscript under review"]},
+ {t:"ADEPT: CPG2 enzyme production",w:"Nov 2025 – present",o:"College of Medicine, Qatar University",g:"Bench",b:[
+  "Took over and reproduced the CPG2 production workflow end to end: plasmid cloning, bacterial expression, sonication and purification",
+  "Confirmed the purified enzyme by SDS-PAGE and anti-His Western blot (single band at ~42 kDa, the CPG2 monomer)",
+  "Optimizing induction conditions to move engineered CPG2 mutants from inclusion bodies into the soluble fraction",
+  "Helped prepare a Qatar Anti-Doping Agency collaborative grant proposal (awarded)"]},
+ {t:"Silver nanoparticles from Nigella sativa",w:"Sep – Dec 2023",o:"Mahatma Gandhi University, Kottayam",g:"Bench",b:[
+  "Synthesized silver nanoparticles and characterized them by UV-Vis spectroscopy and SEM (20–50 nm)",
+  "Ran MTT cytotoxicity assays on HeLa cells: 42% growth reduction at 50 µg/mL"]},
+ {t:"PD-L1 in colorectal cancer cell lines",w:"Sep – Nov 2022",o:"Rajiv Gandhi Centre for Biotechnology",g:"Bench",b:[
+  "Cultured colorectal cancer cell lines and ran MTT viability assays",
+  "Assisted with PD-L1 expression studies by flow cytometry and Western blot"]},
+ {t:"Isolation of MRSA from cow dung (MSc thesis)",w:"Oct 2020 – Mar 2021",o:"University of Madras, Chennai",g:"Microbiology",b:[
+  "Isolated methicillin-resistant Staphylococcus aureus by selective culture and confirmed it by Gram staining and biochemical tests",
+  "Profiled susceptibility to eight antibiotics; presented at ICEMST 2021"]}
+];
+$('proj').innerHTML=P.map(p=>`<article class="card"><div class="meta"><b>${p.g}</b><span>${p.w}</span><span>${p.o}</span></div><h3>${p.t}</h3><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+const U=[
+ ["<b>Ahsan, K.P.</b>, Jaleel, A., Chaudhary, H., Bhattacharjee, S., Dan, S., & Dilshani, J. (2022). Comparative studies of antibacterial activity of Ocimum sanctum and Curcuma longa leaf extracts against E. coli and Staphylococcus aureus. <em>International Journal of Health Sciences</em>, 6(S5), 3694–3701.","Published"],
+ ["<b>Ahsan, K.P.</b>, Thoudam, J., Wagh, V., Mitra, D., Sanyal, A., Arambam, N., & Panda, K.C. (2022). The implication of MYC oncogene in cancer and its therapy. <em>Advances in Bioresearch</em>, 13(2), 208–215.","Published"],
+ ["<b>Ahsan, J.</b>, Razali, R.B.M., & Bashraheel, S.S. (2026). Machine learning-based rare variant pathogenicity classification in triple-negative breast cancer: an exome sequencing study with external model training.","Under review"],
+ ["<b>Ahsan, J.</b>, & Bashraheel, S. (2026). Antibody-directed enzyme prodrug therapy: recent advances in the CPG2 platform for targeted cancer treatment.","In preparation"]];
+$('pubs').innerHTML=U.map(([a,s])=>`<li>${a}<br><span class="st">${s}</span></li>`).join('');
+$('talks').innerHTML=["Isolation and identification of MRSA from cow dung. ICEMST, Coimbatore, 2021","Comparative antibacterial activity of Ocimum sanctum and Curcuma longa extracts. ICEACBS, Puducherry, 2020","Sustainable agriculture. Nobel Laureate Lecture Series, IGEN Chennai, 2020 (Best Presentation Award)"].map(x=>`<li>${x}</li>`).join('');
+
+const S={"Protein work":["Plasmid cloning","Bacterial protein expression","Sonication","Purification","SDS-PAGE","Western blot"],
+ "Cell culture and assays":["Mammalian cell culture","MTT assays","Flow cytometry (assisted)","ELISA"],
+ "Molecular biology and microbiology":["DNA isolation","PCR and qPCR","Sanger sequencing","Gel electrophoresis","Aseptic technique","Antibiotic susceptibility testing"],
+ "Data and genomics":["R","Python","Whole-exome variant analysis","Logistic regression and random forest","Survival analysis","Single-cell RNA-seq (learning)"],
+ "Lab practice":["Lab SOPs","Quality control","Biosafety (CITI)","ISO 17025"],
+ "Writing and tools":["Manuscript and grant writing","Microsoft Office","EndNote","AI workflow automation (Claude, n8n)"]};
+$('sk').innerHTML=Object.entries(S).map(([k,v])=>`<div><h3>${k}</h3><div class="chips">${v.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+/* cell texture for the header band */
+const svg=$('cells');svg.setAttribute('viewBox','0 0 1200 430');
+let r=7,rnd=()=>(r=(r*9301+49297)%233280)/233280,c='';
+const col=['#2c5c58','#3f7f78','#7a1f2e','#a3485a','#1f3f3c','#5aa39a'];
+for(let i=0;i<120;i++){const x=rnd()*1200,y=rnd()*430,s=4+rnd()*rnd()*46,k=col[Math.floor(rnd()*col.length)];c+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${s.toFixed(1)}" fill="${k}" fill-opacity="${(.18+rnd()*.4).toFixed(2)}" stroke="${k}" stroke-opacity=".7" stroke-width="1.2"/>`;if(s>18)c+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(s*.3).toFixed(1)}" fill="${k}" fill-opacity=".8"/>`}
+svg.innerHTML=c;
+}
+</script>
+</body>
+</html>
