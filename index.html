@@ -36,7 +36,7 @@ nav a{flex:none;color:#e9ecea;text-decoration:none;font-size:15px}
 nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 @media(max-width:600px){nav b{display:none}nav .wrap{gap:16px}}
 </style>
-<nav><div class="wrap"><b>JADHEER AHSAN K.P.</b><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<nav><div class="wrap"><b>JADHEER AHSAN K.P.</b><a href="#about">About</a><a href="#interests">Interests</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
 
 <style>
 .hero{position:relative;background:var(--dark);overflow:hidden}
@@ -115,15 +115,81 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 <style>
 .lead{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(24px,3vw,30px);line-height:1.3;margin:0 0 18px}
 .cols p{margin:0 0 14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.tabs button{font:600 15px "Source Sans 3",sans-serif;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;min-height:40px}
+.tabs button[aria-selected=true]{background:var(--wine);border-color:var(--wine);color:light-dark(#fff,#16201f)}
+.tabs button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.panel h3{font:500 21px/1.25 Oswald;text-transform:uppercase;margin:18px 0 8px}
+.panel ul{margin:0 0 10px;padding-left:20px}.panel li{margin:5px 0}
+.panel .main{display:inline-block;font:600 13px/1 "Source Sans 3";padding:5px 10px;border-radius:999px;background:var(--teal);color:light-dark(#fff,#16201f);margin-bottom:12px}
+.panel .link{font-size:14px;color:var(--soft);margin-top:14px}
 </style>
-<section class="sec alt"><div class="wrap cols">
+<section class="sec alt" id="interests"><div class="wrap cols">
  <h2 class="big">Research<br><span class="it">interests</span></h2>
  <div>
-  <p class="lead">How do tumor cells reprogram myeloid cells and macrophages in the tumor microenvironment to suppress immunity, and can that reprogramming be reversed?</p>
-  <p>I am currently working on “Integrative Analysis of Single-Cell RNA Sequencing Data to Uncover Cellular Heterogeneity in Tumor Microenvironment”, which looks at the different cell populations inside tumors and how they vary.</p>
-  <p>My earlier work gave me the tools for this question: cell culture and protein work at the bench, and cancer genomics with machine learning on the computational side. For my PhD, I want to study the tumor microenvironment in a wet-lab-led group, with these analysis skills alongside.</p>
+  <div class="tabs" role="tablist" aria-label="Research areas">
+   <button role="tab" id="t-tme" aria-controls="p-tme" aria-selected="true">Tumor microenvironment</button>
+   <button role="tab" id="t-genomics" aria-controls="p-genomics" aria-selected="false" tabindex="-1">Cancer genomics and ML</button>
+   <button role="tab" id="t-nano" aria-controls="p-nano" aria-selected="false" tabindex="-1">Nanomedicine and targeted therapy</button>
+   <button role="tab" id="t-amr" aria-controls="p-amr" aria-selected="false" tabindex="-1">Antimicrobial resistance</button>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p-tme" aria-labelledby="t-tme">
+   <span class="main">Main focus</span>
+   <p class="lead">How do tumor cells reprogram myeloid cells and macrophages in the tumor microenvironment to suppress immunity, and can that reprogramming be reversed?</p>
+   <p>I am currently working on “Integrative Analysis of Single-Cell RNA Sequencing Data to Uncover Cellular Heterogeneity in Tumor Microenvironment”, which looks at the different cell populations inside tumors and how they vary.</p>
+   <h3>Related work</h3>
+   <ul>
+    <li>Single-cell RNA-seq analysis of tumor microenvironment heterogeneity (current, pipeline setup stage)</li>
+    <li>Cultured colorectal cancer cell lines and assisted with PD-L1 expression studies by flow cytometry and Western blot, Rajiv Gandhi Centre for Biotechnology (2022)</li>
+    <li>MTT viability assays to assess checkpoint-inhibitor response</li>
+   </ul>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p-genomics" aria-labelledby="t-genomics" hidden>
+   <p class="lead">Can machine learning tell disease-driving mutations apart from harmless ones better than standard scores?</p>
+   <p>In a triple-negative breast cancer exome study at Qatar University, I built the analysis pipeline in R and Python and a variant pathogenicity classifier trained on an independent cohort.</p>
+   <h3>Related work</h3>
+   <ul>
+    <li>5-feature classifier trained on 859 ClinVar-labelled rare variants from an independent 251-patient cohort, tested on 208 variants from our own 19 tumor-normal pairs</li>
+    <li>Caught all 36 pathogenic variants in the test set, seven of which CADD alone missed at its standard threshold</li>
+    <li>Driver gene discovery, pathway enrichment and survival analysis (METABRIC); manuscript under review</li>
+    <li>Tools: R (PCA, clusterProfiler, Kaplan-Meier), Python (scikit-learn, XGBoost, SHAP)</li>
+   </ul>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p-nano" aria-labelledby="t-nano" hidden>
+   <p class="lead">Can nanoparticles and enzyme-based strategies deliver cancer treatment more selectively?</p>
+   <p>I have worked on both green-synthesized nanoparticles for anticancer activity and enzyme production for antibody-directed enzyme prodrug therapy (ADEPT).</p>
+   <h3>Related work</h3>
+   <ul>
+    <li>Synthesized silver nanoparticles from <i>Nigella sativa</i> extract, characterized by UV-Vis and SEM (20–50 nm); reduced HeLa cell growth by 42% at 50 µg/mL in MTT assays, Mahatma Gandhi University (2023)</li>
+    <li>ADEPT project, Qatar University (2025–present): plasmid cloning, bacterial expression, sonication and purification of the CPG2 enzyme, confirmed by SDS-PAGE and anti-His Western blot (~42 kDa monomer)</li>
+    <li>Co-authoring a review on the CPG2 platform for targeted cancer treatment</li>
+   </ul>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p-amr" aria-labelledby="t-amr" hidden>
+   <p class="lead">How do resistant bacteria escape antibiotics, and how can we detect them early?</p>
+   <p>My microbiology training centred on antibiotic resistance, from isolating resistant strains to clinical susceptibility testing.</p>
+   <h3>Related work</h3>
+   <ul>
+    <li>MSc thesis: isolated methicillin-resistant <i>Staphylococcus aureus</i> (MRSA) by selective culture, confirmed by Gram staining and a biochemical panel, and profiled susceptibility to eight antibiotics against an ATCC control; presented at ICEMST 2021</li>
+    <li>Laboratory Assistant, Meditech (2021): processed clinical specimens for bacterial and fungal culture and ran antibiotic susceptibility testing under CLSI-aligned protocols</li>
+    <li>First-author paper on the antibacterial activity of <i>Ocimum sanctum</i> and <i>Curcuma longa</i> extracts against <i>E. coli</i> and <i>S. aureus</i> (International Journal of Health Sciences, 2022)</li>
+   </ul>
+  </div>
  </div>
 </div></section>
+<script>
+(()=>{const map={tme:'tme',genomics:'genomics',nano:'nano',amr:'amr'};
+const tabs=[...document.querySelectorAll('#interests [role=tab]')];
+function show(k,focus){tabs.forEach(t=>{const on=t.id==='t-'+k;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!on;if(on&&focus)t.focus();});}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>{const k=t.id.slice(2);show(k);history.replaceState(null,'','#'+k);});
+ t.addEventListener('keydown',e=>{let j=null;if(e.key==='ArrowRight')j=(i+1)%tabs.length;if(e.key==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;if(j!==null){e.preventDefault();const k=tabs[j].id.slice(2);show(k,true);history.replaceState(null,'','#'+k);}});});
+function fromHash(){const k=location.hash.slice(1);if(map[k]){show(k);document.getElementById('interests').scrollIntoView();}}
+window.addEventListener('hashchange',fromHash);fromHash();})();
+</script>
 
 <style>
 .cards{display:grid;gap:0}
@@ -133,6 +199,10 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 .card .meta b{color:var(--wine);font-weight:600}
 .card h3{font:500 21px/1.25 Oswald;text-transform:uppercase;margin-bottom:8px}
 .card ul{margin:0;padding-left:20px}.card li{margin:4px 0}
+.card{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:22px;align-items:start}
+.card .fig{aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--dark)}
+.card .fig svg,.card .fig img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:620px){.card{grid-template-columns:1fr}.card .fig{max-width:320px}}
 </style>
 <section class="sec" id="research"><div class="wrap cols">
  <h2 class="big">Research<br><span class="it">experience</span></h2>
@@ -207,32 +277,41 @@ const $=id=>document.getElementById(id);
 $('inst').innerHTML=["College of Medicine, Qatar University","Qatar University","Mahatma Gandhi University","Rajiv Gandhi Centre for Biotechnology","University of Madras","Meditech, Kerala"].map(x=>`<span>${x}</span>`).join('');
 
 const P=[
- {t:"Integrative Analysis of Single-Cell RNA Sequencing Data to Uncover Cellular Heterogeneity in Tumor Microenvironment",w:"Nov 2026 – present",o:"College of Medicine, Qatar University",g:"Current focus, in progress",b:[
+ {k:"sc",t:"Integrative Analysis of Single-Cell RNA Sequencing Data to Uncover Cellular Heterogeneity in Tumor Microenvironment",w:"Nov 2026 – present",o:"College of Medicine, Qatar University",g:"Current focus, in progress",b:[
   "Single-cell RNA-seq analysis of cellular heterogeneity in the tumor microenvironment; at the literature review and pipeline setup stage, no results yet"]},
- {t:"Machine learning for rare variant pathogenicity in TNBC",w:"Jan – Oct 2026",o:"Qatar University",g:"Genomics and ML",b:[
+ {k:"ml",t:"Machine learning for rare variant pathogenicity in TNBC",w:"Jan – Oct 2026",o:"Qatar University",g:"Genomics and ML",b:[
   "Processed whole-exome sequencing data from 19 tumor-normal pairs in an R and Python pipeline",
   "Caught a mutation burden ~100-fold above published TNBC rates and rebuilt variant calling from raw FASTQ",
   "Trained a classifier on 859 ClinVar-labelled variants from an independent 251-patient cohort; on our 208 test variants it detected all 36 pathogenic variants, where CADD alone missed 7 at its standard cutoff (p = 0.016)",
   "Manuscript under review"]},
- {t:"ADEPT: CPG2 enzyme production",w:"Nov 2025 – present",o:"College of Medicine, Qatar University",g:"Bench",b:[
+ {k:"gel",t:"ADEPT: CPG2 enzyme production",w:"Nov 2025 – present",o:"College of Medicine, Qatar University",g:"Bench",b:[
   "Took over and reproduced the CPG2 production workflow end to end: plasmid cloning, bacterial expression, sonication and purification",
   "Confirmed the purified enzyme by SDS-PAGE and anti-His Western blot (single band at ~42 kDa, the CPG2 monomer)",
   "Optimizing induction conditions to move engineered CPG2 mutants from inclusion bodies into the soluble fraction",
   "Helped prepare a Qatar Anti-Doping Agency collaborative grant proposal (awarded)"]},
- {t:"Silver nanoparticles from Nigella sativa",w:"Sep – Dec 2023",o:"Mahatma Gandhi University, Kottayam",g:"Bench",b:[
+ {k:"np",t:"Silver nanoparticles from Nigella sativa",w:"Sep – Dec 2023",o:"Mahatma Gandhi University, Kottayam",g:"Bench",b:[
   "Synthesized silver nanoparticles and characterized them by UV-Vis spectroscopy and SEM (20–50 nm)",
   "Ran MTT cytotoxicity assays on HeLa cells: 42% growth reduction at 50 µg/mL"]},
- {t:"PD-L1 in colorectal cancer cell lines",w:"Sep – Nov 2022",o:"Rajiv Gandhi Centre for Biotechnology",g:"Bench",b:[
+ {k:"pdl1",t:"PD-L1 in colorectal cancer cell lines",w:"Sep – Nov 2022",o:"Rajiv Gandhi Centre for Biotechnology",g:"Bench",b:[
   "Cultured colorectal cancer cell lines and ran MTT viability assays",
   "Assisted with PD-L1 expression studies by flow cytometry and Western blot"]},
- {t:"Isolation of MRSA from cow dung (MSc thesis)",w:"Oct 2020 – Mar 2021",o:"University of Madras, Chennai",g:"Microbiology",b:[
+ {k:"dish",t:"Isolation of MRSA from cow dung (MSc thesis)",w:"Oct 2020 – Mar 2021",o:"University of Madras, Chennai",g:"Microbiology",b:[
   "Isolated methicillin-resistant Staphylococcus aureus by selective culture and confirmed it by Gram staining and biochemical tests",
   "Profiled susceptibility to eight antibiotics; presented at ICEMST 2021"]}
 ];
-$('proj').innerHTML=P.map(p=>`<article class="card"><div class="meta"><b>${p.g}</b><span>${p.w}</span><span>${p.o}</span></div><h3>${p.t}</h3><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+const ART={
+ sc:()=>{let r=3,R=()=>(r=(r*9301+49297)%233280)/233280,c='';const cl=[[60,50,'#5cc8bf'],[140,45,'#ff9fb0'],[100,105,'#f2c14e'],[45,115,'#8fb3ff'],[160,110,'#b8e986']];for(const[x,y,k]of cl)for(let i=0;i<55;i++){const a=R()*6.28,d=R()*R()*26;c+=`<circle cx="${(x+Math.cos(a)*d).toFixed(1)}" cy="${(y+Math.sin(a)*d).toFixed(1)}" r="2.2" fill="${k}" fill-opacity=".85"/>`}return c+'<text x="8" y="146" font-size="9" fill="#aab5b2" font-family="sans-serif">UMAP of tumor cell populations (illustration)</text>'},
+ ml:()=>{let c='<line x1="20" y1="130" x2="190" y2="130" stroke="#aab5b2"/><line x1="20" y1="130" x2="20" y2="15" stroke="#aab5b2"/><line x1="20" y1="130" x2="190" y2="15" stroke="#5a605c" stroke-dasharray="4 4"/>';c+='<path d="M20 130 C 24 40, 60 22, 190 16" fill="none" stroke="#5cc8bf" stroke-width="3"/><path d="M20 130 C 40 80, 90 45, 190 18" fill="none" stroke="#ff9fb0" stroke-width="2.5"/>';return c+'<text x="120" y="110" font-size="10" fill="#5cc8bf" font-family="sans-serif">classifier</text><text x="120" y="122" font-size="10" fill="#ff9fb0" font-family="sans-serif">CADD alone</text><text x="8" y="146" font-size="9" fill="#aab5b2" font-family="sans-serif">ROC curve (illustration)</text>'},
+ gel:()=>{let c='<rect x="18" y="12" width="174" height="120" rx="4" fill="#dfe6ea"/>';const lanes=6;for(let l=0;l<lanes;l++){const x=30+l*27;[22,34,48,66,88,110].forEach((y,i)=>{if(l===0)c+=`<rect x="${x}" y="${y}" width="18" height="3" fill="#4b5f8a" opacity=".7"/>`;});if(l>0){c+=`<rect x="${x}" y="57" width="18" height="${l===1?3:5}" rx="1" fill="#1f3a78" opacity="${l===1?.35:.85}"/>`;if(l<3)c+=`<rect x="${x}" y="90" width="18" height="3" fill="#1f3a78" opacity=".3"/>`;}}return c+'<text x="8" y="146" font-size="9" fill="#aab5b2" font-family="sans-serif">SDS-PAGE: CPG2 band at ~42 kDa (illustration)</text>'},
+ np:()=>{let r=11,R=()=>(r=(r*9301+49297)%233280)/233280,c='<defs><radialGradient id="ag"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c9ced6"/><stop offset="1" stop-color="#6c7480"/></radialGradient></defs>';for(let i=0;i<34;i++){const x=15+R()*180,y=12+R()*115,s=4+R()*9;c+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${s.toFixed(1)}" fill="url(#ag)"/>`}return c+'<text x="8" y="146" font-size="9" fill="#aab5b2" font-family="sans-serif">Silver nanoparticles, 20–50 nm (illustration)</text>'},
+ pdl1:()=>{let c='';[[60,60,34],[140,70,30],[100,112,22]].forEach(([x,y,s])=>{c+=`<circle cx="${x}" cy="${y}" r="${s}" fill="#7a1f2e" fill-opacity=".5" stroke="#ff9fb0" stroke-width="1.5"/><circle cx="${x}" cy="${y}" r="${s*.38}" fill="#a3485a"/>`;for(let a=0;a<6.28;a+=0.7)c+=`<path d="M${(x+Math.cos(a)*s).toFixed(1)} ${(y+Math.sin(a)*s).toFixed(1)} l${(Math.cos(a)*7).toFixed(1)} ${(Math.sin(a)*7).toFixed(1)}" stroke="#f2c14e" stroke-width="2.5" stroke-linecap="round"/>`});return c+'<text x="8" y="146" font-size="9" fill="#aab5b2" font-family="sans-serif">Cancer cells with surface PD-L1 (illustration)</text>'},
+ dish:()=>{let r=5,R=()=>(r=(r*9301+49297)%233280)/233280,c='<circle cx="105" cy="70" r="62" fill="#e9d36b" fill-opacity=".9" stroke="#f5f0d0" stroke-width="3"/>';for(let i=0;i<40;i++){const a=R()*6.28,d=Math.sqrt(R())*52;c+=`<circle cx="${(105+Math.cos(a)*d).toFixed(1)}" cy="${(70+Math.sin(a)*d).toFixed(1)}" r="${(2+R()*3).toFixed(1)}" fill="#f6e27a" stroke="#c9a92b" stroke-width=".8"/>`}c+='<circle cx="80" cy="55" r="13" fill="#fff8d0" fill-opacity=".9"/><circle cx="80" cy="55" r="4" fill="#fff"/>';return c+'<text x="8" y="146" font-size="9" fill="#aab5b2" font-family="sans-serif">MRSA on mannitol salt agar (illustration)</text>'}};
+const fig=p=>p.img?`<div class="fig"><img src="${p.img}" alt="${p.alt||p.t}"></div>`:`<div class="fig"><svg viewBox="0 0 210 152" role="img" aria-label="Illustration for ${p.t.replace(/"/g,'')}"><rect width="210" height="152" fill="#16201f"/>${ART[p.k]()}</svg></div>`;
+$('proj').innerHTML=P.map(p=>`<article class="card">${fig(p)}<div><div class="meta"><b>${p.g}</b><span>${p.w}</span><span>${p.o}</span></div><h3>${p.t}</h3><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul></div></article>`).join('');
 
 const U=[
- ["<b>Ahsan, K.P.</b>, Jaleel, A., Chaudhary, H., Bhattacharjee, S., Dan, S., & Dilshani, J. (2022). Comparative studies of antibacterial activity of Ocimum sanctum and Curcuma longa leaf extracts against E. coli and Staphylococcus aureus. <em>International Journal of Health Sciences</em>, 6(S5), 3694–3701.","Published"],
+ ["<b>Ahsan, K.P.</b>, Jaleel, A., Chaudhary, H., Bhattacharjee, S., Dan, S., & Dilshani, J. (2022). Comparative studies of antibacterial activity of Ocimum sanctum and Curcuma longa leaf extracts against E. coli and Staphylococcus aureus. <em>International Journal of Health Sciences</em>, 6(S5), 3694–3701. <a href=\"https://doi.org/10.53730/ijhs.v6nS5.9322\">doi.org/10.53730/ijhs.v6nS5.9322</a>","Published"],
  ["<b>Ahsan, K.P.</b>, Thoudam, J., Wagh, V., Mitra, D., Sanyal, A., Arambam, N., & Panda, K.C. (2022). The implication of MYC oncogene in cancer and its therapy. <em>Advances in Bioresearch</em>, 13(2), 208–215.","Published"],
  ["<b>Ahsan, J.</b>, Razali, R.B.M., & Bashraheel, S.S. (2026). Machine learning-based rare variant pathogenicity classification in triple-negative breast cancer: an exome sequencing study with external model training.","Under review"],
  ["<b>Ahsan, J.</b>, & Bashraheel, S. (2026). Antibody-directed enzyme prodrug therapy: recent advances in the CPG2 platform for targeted cancer treatment.","In preparation"]];
